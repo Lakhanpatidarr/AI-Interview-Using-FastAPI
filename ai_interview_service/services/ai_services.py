@@ -86,7 +86,7 @@ Introduction:
 """
 
     response = await client.aio.models.generate_content(
-        model="gemini-3.6-flash",
+        model="gemini-2.5-flash",
         contents=prompt,
         config=types.GenerateContentConfig(
             response_mime_type="application/json",
@@ -178,7 +178,7 @@ Possible improvement areas can include:
 
     try:
         response = await client.aio.models.generate_content(
-            model="gemini-3.6-flash",
+            model="gemini-2.5-flash",
             contents=prompt,
             config=types.GenerateContentConfig(
                 response_mime_type="application/json",
